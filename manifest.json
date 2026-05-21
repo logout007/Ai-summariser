@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "AI Chat Summarizer Pro",
+  "version": "1.0.0",
+  "description": "Summarize any AI chat conversation from ChatGPT, Claude, Gemini, or DeepSeek in one click. Supports active tab scraping and pasted links. Choose from Key Points, Executive Summary, Action Items, or a custom prompt format. Powered by Google Gemini AI with a 1M token context window for even the longest chats. Copy summaries to clipboard or download as Markdown files. All data stays local on your machine — no external servers, no tracking.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
